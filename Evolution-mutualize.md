@@ -12,9 +12,9 @@
 flowchart TD
     p(projects list-str)
     pi(projects_index int)
-    t(tasks_-project- list-task)
-    ti(tasks_-project-_index int)
-    q(queue_-id-)
+    t(tasks_.project. list-task)
+    ti(tasks_.project._index int)
+    q(queue_.id.)
     pi-->p
     ti-->t
     p-- n -->t

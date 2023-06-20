@@ -10,9 +10,9 @@
 
 ```mermaid
 flowchart TD
-    p(projects list[str])
+    p(projects list-str)
     pi(projects_index int)
-    t(tasks_<project> list[task])
+    t(tasks_<project> list-task)
     ti(tasks_<project>_index int)
     q(queue_<id>)
     pi-->p

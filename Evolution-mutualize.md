@@ -27,14 +27,39 @@ class task_-project-_index
 task_-project-_index: int 
 
 class queue_-id-
+class error_-id-
 
 projects_index --> projects: Last project run
 projects --> task_-project-: Tasks of the project[n]
 task_-project-_index --> task_-project-: Last queue run
 task_-project- --> queue_-id-: Queue of the task
+task_-project- --> error_-id-: List of tiles in error
+```
+```mermaid
+flowchart TD
+    p(projects list-str)
+    pi(projects_index int)
+    t(tasks_.project. list-task)
+    ti(tasks_.project._index int)
+    q(queue_.id.)
+    e(errors_.id.)
+    pi-->p
+    ti-->t
+    p-- n -->t
+    t-- n -->q
+    t-- n -->e
 ```
 
+An list 
+
+### Task
+
+```yaml
+cmd: command or description of the task
+created_date: Creation date of the task
 status: (creating|progress|error|terminated)
+quue_id: ID if the related queue
+```
 
 ## Slave
 

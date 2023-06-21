@@ -32,8 +32,8 @@ class error_-id-
 projects_index --> projects: Last project run
 projects --> task_-project-: Tasks of the project[n]
 task_-project-_index --> task_-project-: Last queue run
-task_-project- --> queue_-id-: Queue of the task
-task_-project- --> error_-id-: List of tiles in error
+task_-project- --> queue_-project-_-id-: Queue of the task
+task_-project- --> error_-project-_-id-: List of tiles in error
 ```
 ```mermaid
 flowchart TD
@@ -41,8 +41,8 @@ flowchart TD
     pi(projects_index int)
     t(tasks_.project. list-task)
     ti(tasks_.project._index int)
-    q(queue_.id.)
-    e(errors_.id.)
+    q(queue_-project-_.id.)
+    e(errors_-project-_.id.)
     pi-->p
     ti-->t
     p-- n -->t
